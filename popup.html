@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Select to Translate</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="popup">
+      <header class="header">
+        <div class="title-group">
+          <img src="icons/icon48.png" alt="Logo" class="logo" />
+          <div>
+            <h1>Select to Translate</h1>
+            <p class="subtitle">Instant tooltip translation</p>
+          </div>
+        </div>
+        <label class="switch" title="Enable or disable extension">
+          <input type="checkbox" id="enabledToggle" checked />
+          <span class="slider"></span>
+        </label>
+      </header>
+
+      <main class="content">
+        <div class="field">
+          <label>Source Language</label>
+          <div class="lang-picker" id="sourceLangPicker"></div>
+        </div>
+
+        <div class="field">
+          <label>Target Language</label>
+          <div class="lang-picker" id="targetLangPicker"></div>
+        </div>
+      </main>
+
+      <footer class="footer">
+        <span>Highlight any text and click <strong>Translate</strong>, or right-click and choose <strong>Translate</strong>.</span>
+      </footer>
+    </div>
+    <script src="languages.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>
